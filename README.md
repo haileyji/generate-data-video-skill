@@ -1,4 +1,4 @@
-# srt-data-video
+# generate-data-video-skill
 
 基于 **SRT 字幕 + Word(.docx) 报告** 的 HyperFrames + GSAP 数据动画视频生成 skill。
 
@@ -34,7 +34,7 @@
 ## 目录结构
 
 ```
-skills/srt-data-video/
+generate-data-video-skill/
 ├── SKILL.md                          # 主入口协议
 ├── references/                       # 各阶段协议文档
 │   ├── storyboard-parser.md          # 分镜 + 数据对齐协议

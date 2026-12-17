@@ -1,10 +1,10 @@
 # Storyboard Parser Reference
 
-本文件是 `srt-data-video` 工作流中的「分镜 + 数据对齐」阶段协议，由主 Agent 指派 SubAgent 读取并执行。
+本文件是 `generate-data-video-skill` 工作流中的「分镜 + 数据对齐」阶段协议，由主 Agent 指派 SubAgent 读取并执行。
 
 ## 输入契约
 
-- `skillRoot`：`srt-data-video` skill 的绝对路径
+- `skillRoot`：`generate-data-video-skill` skill 的绝对路径
 - `projectRoot`：项目根目录绝对路径
 - `srtPath`：SRT 文件绝对路径
 - `reportPath`：`{projectRoot}/report.json`（由 `extract-report.mjs` 生成）

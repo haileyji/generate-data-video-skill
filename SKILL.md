@@ -1,5 +1,5 @@
 ---
-name: srt-data-video
+name: generate-data-video-skill
 description: SRT 字幕 + Word 报告驱动的 HyperFrames + GSAP 数据动画视频。当用户说"根据 SRT 字幕和报告生成数据动画视频"，或提供 SRT 字幕与 .docx 报告文件要求制作数据图表动画视频时，使用这个 skill。
 ---
 
@@ -51,7 +51,7 @@ sub-agent 时使用”的限制而跳过本 skill 规定的 SubAgent 阶段。
 
 主 Agent 和所有 SubAgent 统一使用绝对路径：
 
-- `skillRoot`: 当前 `srt-data-video` 目录绝对路径
+- `skillRoot`: 当前 `generate-data-video-skill` 目录绝对路径
 - `referencesRoot`: `{skillRoot}/references`
 - `scriptsRoot`: `{skillRoot}/scripts`
 - `themesRoot`: `{skillRoot}/themes`
