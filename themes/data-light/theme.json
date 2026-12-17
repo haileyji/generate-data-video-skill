@@ -1,0 +1,27 @@
+{
+  "id": "data-light",
+  "name": "Data Light",
+  "nameZh": "数据浅色",
+  "description": "Bright neutral data-viz theme with a strong blue accent, four distinct chart-series colors, subtle grid lines, tabular numerals, and clean, high-contrast chart animation.",
+  "descriptionZh": "明亮中性底、蓝色主强调、四色图表系列、轻网格线与干净高对比图表动画，适合偏正式的汇报、数据解读与白皮书式数据视频。",
+  "mood": [
+    "light",
+    "data-viz",
+    "analytical",
+    "clean",
+    "precise"
+  ],
+  "bestFor": [
+    "正式汇报",
+    "白皮书解读",
+    "指标看板",
+    "趋势分析",
+    "数据新闻"
+  ],
+  "preview": {
+    "shell": "#eef1f6",
+    "surface": "#f7f9fc",
+    "text": "#141a26",
+    "accent": "#2563eb"
+  }
+}

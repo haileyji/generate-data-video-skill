@@ -1,0 +1,10 @@
+[data-anim] {
+  will-change: transform, opacity, filter, clip-path;
+}
+
+.chart-line[data-anim],
+.chart-grid[data-anim],
+.chart-axis[data-anim] {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}

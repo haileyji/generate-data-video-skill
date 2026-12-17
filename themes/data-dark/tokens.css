@@ -1,0 +1,82 @@
+/* Theme: data-dark */
+:root {
+  --shell: #0b0d12;
+  --surface: #12151c;
+  --surface-2: #1a1e27;
+  --surface-3: #232938;
+  --text: #e8ecf4;
+  --text-2: #d2d8e4;
+  --text-mute: #8b94a6;
+  --text-faint: #4a5264;
+  --ghost-type-color: rgba(232, 236, 244, 0.04);
+  --rule: #2a3140;
+  --grid: #222a38;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.16);
+  --accent-glow: rgba(79, 140, 255, 0.5);
+
+  --chart-series-1: #4f8cff;
+  --chart-series-2: #2dd4bf;
+  --chart-series-3: #f5a524;
+  --chart-series-4: #a78bfa;
+
+  --font-display-cn: "Source Han Sans SC", -apple-system, sans-serif;
+  --font-display-en: "Inter", "Helvetica Neue", sans-serif;
+  --font-body: "Source Han Sans SC", -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-features: "tnum", "lnum";
+
+  --stage-pad-x: 140px;
+  --stage-pad-y: 96px;
+  --r-flat: 0;
+  --r-sm: 12px;
+  --rule-w: 1px;
+  --rule-style: solid;
+  --hero-num-font: var(--font-display-en);
+  --hero-num-style: normal;
+  --hero-num-weight: 800;
+  --hero-num-track: -0.02em;
+
+  --type-kicker: 20px;
+  --type-meta: 22px;
+  --type-body-min: 28px;
+  --type-body: 32px;
+  --type-callout: 36px;
+  --type-node: 40px;
+  --type-result: 56px;
+  --type-headline-sm: 64px;
+  --type-headline-md: 76px;
+  --type-headline-lg: 92px;
+  --type-headline-xl: 112px;
+  --type-stat: 160px;
+  --type-ghost: 260px;
+
+  --dur-enter: 0.6s;
+  --dur-emphasis: 0.9s;
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-draw: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-impact: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --surface-vignette:
+    radial-gradient(
+      ellipse at 50% 38%,
+      rgba(35, 41, 56, 0.34) 0%,
+      rgba(18, 21, 28, 0.12) 42%,
+      rgba(11, 13, 18, 0) 72%
+    ),
+    linear-gradient(
+        rgba(232, 236, 244, 0.024) 1px,
+        transparent 1px
+      ) 0 0 / 96px 96px,
+    linear-gradient(
+        90deg,
+        rgba(232, 236, 244, 0.02) 1px,
+        transparent 1px
+      ) 0 0 / 96px 96px,
+    radial-gradient(
+      circle at 50% 62%,
+      rgba(11, 13, 18, 0) 0%,
+      rgba(0, 0, 0, 0.55) 100%
+    );
+  --grain-opacity: 0.05;
+}

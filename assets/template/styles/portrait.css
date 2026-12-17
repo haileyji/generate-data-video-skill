@@ -1,0 +1,38 @@
+/* Portrait orientation (9:16, 1080x1920) base overrides.
+   Loaded after tokens.css / base.css / motion.css for portrait projects only. */
+:root {
+  --canvas-w: 1080px;
+  --canvas-h: 1920px;
+
+  /* 竖屏舞台：减少横向留白，增加纵向安全区 */
+  --stage-pad-x: 88px;
+  --stage-pad-y: 128px;
+
+  /* 竖屏字号整体放大，标题约 x1.35 */
+  --type-kicker: 22px;
+  --type-meta: 24px;
+  --type-body-min: 30px;
+  --type-body: 36px;
+  --type-callout: 40px;
+  --type-node: 44px;
+  --type-result: 64px;
+  --type-headline-sm: 76px;
+  --type-headline-md: 88px;
+  --type-headline-lg: 104px;
+  --type-headline-xl: 124px;
+  --type-stat: 176px;
+  --type-ghost: 300px;
+}
+
+.scene-pad {
+  gap: 40px;
+}
+
+.headline {
+  max-width: 100%;
+  line-height: 1.08;
+}
+
+.subline {
+  max-width: 100%;
+}

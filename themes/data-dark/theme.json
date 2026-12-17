@@ -1,0 +1,27 @@
+{
+  "id": "data-dark",
+  "name": "Data Dark",
+  "nameZh": "数据暗色",
+  "description": "Cool graphite data-viz theme with a blue primary accent, four distinct chart-series colors, visible grid lines, tabular numerals, and crisp, high-contrast chart animation.",
+  "descriptionZh": "冷灰石墨底、蓝色主强调、四色图表系列、清晰网格线、等宽数字与高对比图表动画，适合数据报告、趋势解读与指标分析类数据动画视频。",
+  "mood": [
+    "dark",
+    "data-viz",
+    "analytical",
+    "graph",
+    "precise"
+  ],
+  "bestFor": [
+    "数据报告解读",
+    "趋势分析",
+    "指标对比",
+    "经营/财务数据",
+    "数据新闻"
+  ],
+  "preview": {
+    "shell": "#0b0d12",
+    "surface": "#12151c",
+    "text": "#e8ecf4",
+    "accent": "#4f8cff"
+  }
+}
